@@ -1,0 +1,120 @@
+
+/* Basic styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #2563a6;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #333;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #66ccff;
+}
+
+/* Common section styling */
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 8px;
+}
+
+/* Section headings */
+h2 {
+    color: #2563a6;
+    border-bottom: 2px solid #2563a6;
+    padding-bottom: 8px;
+}
+
+/* Skills section */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background-color: #e3effa;
+    color: #2563a6;
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+
+/* Projects section */
+.projects-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project {
+    background-color: #f4f6f8;
+    padding: 15px;
+    width: 250px;
+    border-left: 4px solid #2563a6;
+}
+
+.project h3 {
+    color: #2563a6;
+}
+
+/* Contact section */
+#contact a {
+    color: #2563a6;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Responsive design */
+@media screen and (max-width: 600px) {
+
+    section {
+        width: 85%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .projects-list {
+        flex-direction: column;
+    }
+
+    .project {
+        width: auto;
+    }
+
+}
